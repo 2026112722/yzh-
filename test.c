@@ -5,5 +5,11 @@ int main()
     {
 	return 1;
     }
+
+    printf("sisjis\n");
+    printf("sisjis\n");
+    printf("sisjis\n");
+    printf("sisjis\n");
+    printf("sisjis\n");
     return 0;
 }
